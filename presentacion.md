@@ -1,0 +1,3 @@
+- Nombre: Kevin Alexis Figueroa Piernagorda
+- Mesa: 4
+- Proyecto: Velora
